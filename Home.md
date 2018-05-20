@@ -25,6 +25,12 @@ Later applied prediction analysis using decision tree algorithm in R Studio
 
 Based on User Input parameters, algorithm will predict the patent diabetics status 
 
+Note: The code that is given in this repository is belong to the site that used to represent the project which includes
+ 
+- sample code 
+- Tools used
+- Results
+- Sample Testdata etc
 
 
 
